@@ -4,6 +4,7 @@ import ProductView from '../pages/ProductView.vue';
 import ProductGallery from '../pages/ProductGallery.vue';
 import EnterpriseView from '../pages/EnterpriseView.vue';
 import SupportView from '../pages/SupportView.vue';
+import LandingPageView from '../pages/LandingPageView.vue';
 
 const routes = [
   { path: '/', component: HomeView },
@@ -11,6 +12,7 @@ const routes = [
   { path: '/suporte', component: SupportView },
   { path: '/product-gallery', component: ProductGallery },
   { path: '/product/:id', component: ProductView},
+  { path: '/:slug', component: LandingPageView },
 ];
 
 const router = createRouter({

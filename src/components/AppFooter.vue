@@ -28,7 +28,7 @@ const route = useRoute();
 					E-mail: megapowerindsom@gmail.com
 				</p>
 				<p data-aos="fade-up" data-aos-offset="50" class="text-sm hidden lg:flex lg:text-[0.6rem] text-white mb-12 lg:mb-4">
-					© 2025 MPowerSound. Todos os direitos reservados.
+					© 2027 MPowerSound. Todos os direitos reservados.
 				</p>
 			</div>
 		</div>
@@ -71,12 +71,12 @@ const route = useRoute();
 					<p data-aos="fade-up" data-aos-offset="50" class="text-[0.74rem] lg:text-[0.6rem] tracking-wider flex lg:text-xs text-white lg:mb-2 mb-6">
 						Powered By:
 					</p>
-					<a href="https://dcodev.com.br/" target="_blank">
+					<a href="https://wa.me/5519983904078" target="_blank" rel="noopener noreferrer">
 						<img data-aos="fade-up" alt="icon criadores do site" class="h-6 lg:h-4 mb-8 lg:mb-8 cursor-pointer" src="../assets/img/icons/dcodev-white_1.webp"/>
 					</a>
 				</div>
 				<p data-aos="fade-up" data-aos-offset="50" class="text-[0.74rem] tracking-wider flex lg:hidden lg:text-xs text-white mb-4">
-					© 2025 MPowerSound. Todos os direitos reservados.
+					© 2027 MPowerSound. Todos os direitos reservados.
 				</p>
 			</div>
 		</div>
