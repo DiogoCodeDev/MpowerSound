@@ -20,7 +20,7 @@ const handleNavigate = (target) => {
 <template>
 	<header class="landing-header">
 		<div class="landing-container landing-header__inner">
-			<a class="landing-brand" href="#hero" @click.prevent="handleNavigate('hero')">
+			<a class="landing-brand" href="/" @click.prevent="handleNavigate('/')">
 				<img v-if="brand.logo" :src="brand.logo" :alt="brand.name" />
 				<span v-else>{{ brand.name }}</span>
 			</a>

@@ -141,7 +141,7 @@ const selectShot = (shotId) => {
 </script>
 
 <template>
-	<div v-if="page" class="landing-page" :style="themeStyles">
+	<div v-if="page" :class="['landing-page', `landing-page--${page.slug}`]" :style="themeStyles">
 		<div class="landing-atmosphere" aria-hidden="true">
 			<span
 				v-for="(note, index) in musicalNotes"

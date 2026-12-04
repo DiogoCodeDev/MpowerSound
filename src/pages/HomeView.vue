@@ -2,6 +2,7 @@
 import AppHeader from "../components/AppHeader.vue";
 import { computed } from "vue";
 import AppFooter from "../components/AppFooter.vue";
+import FeaturedProducts from "../components/FeaturedProducts.vue";
 import HomeProducts from "../components/HomeProducts.vue";
 import FindUs from "../components/FindUs.vue";
 import PromotionalBanner from "../components/PromotionalBanner.vue";
@@ -47,6 +48,7 @@ const productArray = computed(() => {
 		<AppHeader class="z-50 px-7 md:px-20 lg:px-32" />
 
 		<main class="z-10 flex flex-col">
+			<FeaturedProducts />
 			<HomeProducts :slides="slidesArray" :products="productArray"/>
 			<PromotionalBanner/>
 			<FindUs/>

@@ -24,7 +24,7 @@ export const landingPages = {
 			duration: "52s",
 		},
 		navigation: [
-			{ label: "Início", target: "hero" },
+			{ label: "Início", target: "/" },
 			{ label: "Produtos", target: "products" },
 			{ label: "Categorias", target: "categories" },
 			{ label: "Contato", target: "contact" },
@@ -162,7 +162,7 @@ export const landingPages = {
 			duration: "42s",
 		},
 		navigation: [
-			{ label: "Início", target: "hero" },
+			{ label: "Início", target: "/" },
 			{ label: "Produto", target: "products" },
 			{ label: "Aplicações", target: "categories" },
 			{ label: "Contato", target: "contact" },
@@ -304,7 +304,7 @@ export const landingPages = {
 			duration: "42s",
 		},
 		navigation: [
-			{ label: "Início", target: "hero" },
+			{ label: "Início", target: "/" },
 			{ label: "Produto", target: "products" },
 			{ label: "Aplicações", target: "categories" },
 			{ label: "Contato", target: "contact" },
